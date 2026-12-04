@@ -207,3 +207,5 @@ Vídeo de demostración: [`docs/demo/demo_entorno3_v3.mp4`](docs/demo/demo_entor
 - Memorias técnicas: [Entorno 1](docs/memorias/Memoria_Entorno1.pdf) · [Entorno 2](docs/memorias/Memoria_Entorno2.pdf) · [Entorno 3](docs/memorias/Memoria_Entorno3.pdf)
 - [Cuaderno de laboratorio](docs/memorias/Cuaderno_de_laboratorio.docx) y [apartado 10.4: mejora del Entorno 3](docs/memorias/Apartado_10_4_Mejora_Entorno3.docx)
 - [Presentación](docs/presentacion/Presentacion_Practica_3_RL_Grupo_7.pptx)
+
+<sub>Nota: en <code>docs/memorias/</code> el documento de referencia es el <b>cuaderno de laboratorio</b>. Las memorias técnicas de cada entorno explican también el desarrollo, pero eran sobre todo documentos internos para coordinarnos entre nosotros y seguir el avance del proyecto.</sub>
